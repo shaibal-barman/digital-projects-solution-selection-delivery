@@ -1,6 +1,6 @@
 # Digital Projects: Solution Selection & Delivery
 
-These projects reflect two parts of my work: helping clients choose solutions that fit their business needs, and keeping delivery on track when requirements change.
+One project involved helping a startup choose an e-commerce platform instead of investing in a full ERP too early. Another involved managing four client projects to their original deadlines despite a late request for additional features.
 
 ## 01. Starting with E-commerce Instead of a Full ERP
 
@@ -27,8 +27,6 @@ The client launched an online store with a solution that fit its business needs 
 **The situation**
 
 I was managing four client projects with demanding delivery deadlines. As one project approached completion, the client requested additional features but still expected the original delivery date to remain unchanged.
-
-The additional work had to be accommodated without putting the agreed deadline at risk.
 
 **My approach**
 
